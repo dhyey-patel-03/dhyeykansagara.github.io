@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <circle cx="400" cy="225" r="160" fill="#8b5cf6" opacity="0.07"/>
+  <rect x="130" y="95" width="540" height="260" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="165" y="130" width="470" height="36" rx="8" fill="#1e293b"/>
+  <rect x="180" y="142" width="160" height="12" rx="4" fill="url(#accent3)"/>
+  <rect x="165" y="185" width="225" height="135" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <rect x="410" y="185" width="225" height="135" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="277" cy="252" r="32" fill="#3b82f6" opacity="0.2" stroke="#3b82f6" stroke-width="2"/>
+  <circle cx="522" cy="252" r="32" fill="#8b5cf6" opacity="0.2" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="400" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">Sample Project Preview — Replace with your screenshot</text>
+</svg>

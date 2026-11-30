@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="paccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="160" fill="url(#pbg)"/>
+  <circle cx="160" cy="122" r="46" fill="#334155" stroke="url(#paccent)" stroke-width="3"/>
+  <path d="M80 268c0-44.2 35.8-80 80-80s80 35.8 80 80" fill="#334155" stroke="url(#paccent)" stroke-width="3"/>
+  <text x="160" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">Profile Photo</text>
+</svg>
